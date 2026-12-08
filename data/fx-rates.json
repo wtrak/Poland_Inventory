@@ -1,36 +1,36 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "source": "European Central Bank daily reference rates",
   "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
   "base_note": "1 EUR reference rates normalized into USD and PLN. Refreshed by the hourly workflow; ECB normally publishes once per business day.",
   "rates": {
     "CZK": {
-      "usd_per_unit": 0.04455243,
-      "pln_per_unit": 0.18165416
+      "usd_per_unit": 0.04429651,
+      "pln_per_unit": 0.18167449
     },
     "EUR": {
-      "usd_per_unit": 1.0865,
-      "pln_per_unit": 4.43
+      "usd_per_unit": 1.0846,
+      "pln_per_unit": 4.4483
     },
     "GBP": {
-      "usd_per_unit": 1.29855384,
-      "pln_per_unit": 5.29460978
+      "usd_per_unit": 1.29907773,
+      "pln_per_unit": 5.32794347
     },
     "HUF": {
-      "usd_per_unit": 0.00294165,
-      "pln_per_unit": 0.01199404
+      "usd_per_unit": 0.00294089,
+      "pln_per_unit": 0.01206155
     },
     "PLN": {
-      "usd_per_unit": 0.24525959,
+      "usd_per_unit": 0.24382348,
       "pln_per_unit": 1.0
     },
     "RON": {
-      "usd_per_unit": 0.20311828,
-      "pln_per_unit": 0.8281767
+      "usd_per_unit": 0.20272139,
+      "pln_per_unit": 0.83142686
     },
     "USD": {
       "usd_per_unit": 1.0,
-      "pln_per_unit": 4.07731247
+      "pln_per_unit": 4.10132768
     }
   }
 }
